@@ -13,10 +13,11 @@ You can set the frequency on which you make the *difference*.
 The range between 20Hz to 5,000Hz (5kHz) is available.
 
 # Mix (%)
-
-* 0% -- You might hear the original sound without processed one
-* 50% -- You can obviously hear the notch effect phase cancellation makes (This is the way typical phaser works)
-* 100% -- Now you are ready to have fun with delayed sound made by \*pure\* all-pass filter!
+| Settings | Output sound |
+| :------: | ----- |
+| 0%       | You might hear the original sound without processed one |
+| 50%      | You can obviously hear the notch effect phase cancellation makes <br> (This is the way typical phaser works) |
+| 100%     | Now you are ready to have fun with delayed sound made by \*pure\* all-pass filter! |
 
 # Gain (dB)
 
