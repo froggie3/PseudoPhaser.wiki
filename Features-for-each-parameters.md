@@ -1,6 +1,6 @@
 ![Screenshot](https://yokkin.com/wp-content/uploads/2021/01/20210106000542.png)
 
-#" Common between BAND 1 AND BAND 2
+## Common between BAND 1 AND BAND 2
 
 ### Order
 
