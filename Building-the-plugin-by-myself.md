@@ -34,6 +34,6 @@ If you export it as VST3, move put `.dll` file on
 
 ![](https://yokkin.com/wp-content/uploads/2021/01/20210106002536.png)
 
-7. Start the plugin if your DAW finishes finding it.
+7. Start the plugin if your DAW finishes finding it. And that displays like this.
 
 ![](https://yokkin.com/wp-content/uploads/2021/01/20210106000542.png)
