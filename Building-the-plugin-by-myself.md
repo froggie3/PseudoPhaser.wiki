@@ -16,7 +16,7 @@ However, you might avoid this by building this plugin by yourself. If you have d
 
 3. Extract the downloaded zip and start `Cabbage.exe`. And open `PseudoPhaser.csd` from `File > Open Csound File...`
 
-4. Export the plugin the type you want from `File > Export Plugin`. Note that you are going to export it as an **Effect**
+4. Choose the plugin type you like from `File > Export Plugin` and export it. Note that you are going to export it as an ..... _**EFFECT**_
 
 ![](https://yokkin.com/wp-content/uploads/2021/01/20210106000212.png)
 
