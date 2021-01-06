@@ -15,11 +15,11 @@ However, you might avoid this by building this plugin by yourself. If you have d
 3. Extract the downloaded zip and start `Cabbage.exe`. Then open `PseudoPhaser.csd` from `File > Open Csound File...`
 
 4. Choose the plugin type you like from `File > Export Plugin` and export it. Note that you are going to export it as an _**EFFECT**_<br><br>
-You have to export the plugin in the **same directory as** `.csd` **file** so that the plugin reads skin files properly <br><br>
+![](https://yokkin.com/wp-content/uploads/2021/01/20210106000214.png)<br><br>
+You have to export the plugin in the same directory as `.csd` file because the plugin looks for the directory under `/svg` contains some UI components<br><br>
+![](https://yokkin.com/wp-content/uploads/2021/01/20210106121924.png)
 
-![](https://yokkin.com/wp-content/uploads/2021/01/20210106000212.png)
-
-5. Move the exported plugin to these directries<br><br>
+5. Move the exported plugin to these directories<br><br>
 If you export the plugin as VST3, put the `.vst3` file on<br>
 `C:\Program Files\Common Files\VST3` <br><br>
 If you export it as VST3, move put `.dll` file on<br>
