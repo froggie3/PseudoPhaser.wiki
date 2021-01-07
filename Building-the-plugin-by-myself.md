@@ -1,8 +1,8 @@
 # First
 
-The plugins made with [Cabbage Frameworks](https://cabbageaudio.com/), like [ToneZ](https://www.retornz.com/plugins/tonez) are little bit  troublesome because it sometimes causes problem than usual plugins made with plain C++.
+The plugins made with [Cabbage Frameworks](https://cabbageaudio.com/), like [ToneZ](https://www.retornz.com/plugins/tonez) are little bit  troublesome because it sometimes causes more problems than usual plugins coded in  plain C++.
 
-However, you might avoid this by building this plugin by yourself. If you have downloaded and installed the plugin, and in case it won't work, please check these steps and build the plugin. It goes without saying everyone can do this.
+However, you might avoid this by building this plugin by yourself. If you have downloaded and installed the plugin, and in case it won't work, please check these steps and build the plugin by yourself. It goes without saying everyone can do this.
 
 # Steps
 
