@@ -12,7 +12,7 @@ However, you might avoid this by building this plugin by yourself. If you have d
 2. Clone the repository by clicking `Clone > Download ZIP` (Try `git clone` if you want）<br><br>
 ![](https://yokkin.com/wp-content/uploads/2021/01/20210105235252.png)
 
-3. Extract the downloaded zip and start `Cabbage.exe`. Then open `PseudoPhaser.csd` from `File > Open Csound File...`
+3. Extract the downloaded zip archive and start `Cabbage.exe`. Then open `PseudoPhaser.csd` from `File > Open Csound File...`
 
 4. Choose the plugin type you like from `File > Export Plugin` and export it. Note that you are going to export it as an _**EFFECT**_<br><br>
 ![](https://yokkin.com/wp-content/uploads/2021/01/20210106000214.png)<br><br>
@@ -22,7 +22,7 @@ You have to export the plugin in the same directory as `.csd` file because the p
 5. Move the exported plugin to these directories<br><br>
 If you export the plugin as VST3, put the `.vst3` file on<br>
 `C:\Program Files\Common Files\VST3` <br><br>
-If you export it as VST3, move put `.dll` file on<br>
+If you export it as VST3, put `.dll` file on<br>
 `C:\Program Files\Steinberg\VSTPlugins`<br><br>
 
 6. Check the folder that contains the plugin and scan it with your DAW<br><br>
