@@ -19,10 +19,10 @@ However, you might avoid this by building this plugin by yourself. If you have d
 You have to export the plugin in the same directory as `.csd` file because the plugin looks for the directory under `/svg` contains some UI components<br><br>
 ![](https://yokkin.com/wp-content/uploads/2021/01/20210106121924.png)
 
-5. Move the exported plugin to these directories<br><br>
-If you export the plugin as VST3, put the `.vst3` file on<br>
+5. Move the exported plugin and the `.csd` file which has the same filename as the plugin to these directories<br><br>
+If you export the plugin as VST3, put the `.vst3` and `.csd` file on<br>
 `C:\Program Files\Common Files\VST3` <br><br>
-If you export it as VST3, put `.dll` file on<br>
+If you export it as VST3, put `.dll` and `.csd` file on<br>
 `C:\Program Files\Steinberg\VSTPlugins`<br><br>
 
 6. Check the folder that contains the plugin and scan it with your DAW<br><br>
