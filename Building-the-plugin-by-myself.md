@@ -6,27 +6,46 @@ However, you might avoid this by building this plugin by yourself. If you have d
 
 # Steps
 
-1. Download and install Cabbage Audio from [https://cabbageaudio.com/download/](https://cabbageaudio.com/download/) <br><br>
-![](https://yokkin.com/wp-content/uploads/2021/01/20210106000732.png)
+1. Download and install Cabbage Audio from [https://cabbageaudio.com/download/](https://cabbageaudio.com/download/) 
 
-2. Clone the repository by clicking `Clone > Download ZIP` (Try `git clone` if you want）<br><br>
-![](https://yokkin.com/wp-content/uploads/2021/01/20210105235252.png)
+   ![](https://yokkin.com/wp-content/uploads/2021/01/20210106000732.png)
+
+2. Clone the repository by clicking `Clone > Download ZIP` (Try `git clone` if you want）
+
+   ![](https://yokkin.com/wp-content/uploads/2021/01/20210105235252.png)
 
 3. Extract the downloaded zip archive and start `Cabbage.exe`. Then open `PseudoPhaser.csd` from `File > Open Csound File...`
 
-4. Choose the plugin type you like from `File > Export Plugin` and export it. Note that you are going to export it as an _**EFFECT**_<br><br>
-![](https://yokkin.com/wp-content/uploads/2021/01/20210106000214.png)<br><br>
-You have to export the plugin in the same directory as `.csd` file because the plugin looks for the directory under `/svg` contains some UI components<br><br>
-![](https://yokkin.com/wp-content/uploads/2021/01/20210106121924.png)
+4. Choose the plugin type you like from `File > Export Plugin` and export it. Note that you are going to export it as an _**EFFECT**_
 
-5. Move the exported plugin and the `.csd` file which has the same filename as the plugin to these directories<br><br>
-If you export the plugin as VST3, put the `.vst3` and `.csd` file on<br>
-`C:\Program Files\Common Files\VST3` <br><br>
-If you export it as VST3, put `.dll` and `.csd` file on<br>
-`C:\Program Files\Steinberg\VSTPlugins`<br><br>
+   ![](https://yokkin.com/wp-content/uploads/2021/01/20210106000214.png)
 
-6. Check the folder that contains the plugin and scan it with your DAW<br><br>
-![](https://yokkin.com/wp-content/uploads/2021/01/20210106002536.png)
+   You have to export the plugin in the same directory as `.csd` file because the plugin looks for the directory under `/svg` contains some UI components
 
-7. Start the plugin if your DAW finishes finding it. And that displays like this<br><br>
-![](https://yokkin.com/wp-content/uploads/2021/01/20210106000542.png)
+   ![](https://yokkin.com/wp-content/uploads/2021/01/20210106121924.png)
+
+5. Collect the exported file and make the directory and put them into: (but you should make folders for each if you export both VST2 and VST3)
+
+   If you export as VST3:
+   ```
+   svg\PseudoPhaserTemplate.svg
+   PseudoPhaser.vst3
+   PseudoPhaser.csd
+   ```
+   Move the files above to `C:\Program Files\Common Files\VST3\PseudoPhaser`
+
+   If you export as VST2:
+   ```
+   svg\PseudoPhaserTemplate.svg
+   PseudoPhaser.dll
+   PseudoPhaser.csd
+   ```
+   Move the files above to  `C:\Program Files\Steinberg\VSTPlugins\PseudoPhaser` or with regard to VST2 you can move them anywhere else
+
+6. Check the folder that contains the plugin and scan it with your DAW
+
+   ![](https://yokkin.com/wp-content/uploads/2021/01/20210106002536.png)
+
+7. Start the plugin if your DAW finishes finding it. And that displays like this
+
+   ![](https://yokkin.com/wp-content/uploads/2021/01/20210106000542.png)
